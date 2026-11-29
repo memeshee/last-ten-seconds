@@ -1,0 +1,9 @@
+# raw captures: hundreds of MB of JSONL and page grabs, keep them out of git
+captures/
+shots/
+shots-test/
+out/
+*.mp4
+*.webm
+press/
+node_modules/
